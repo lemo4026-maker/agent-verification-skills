@@ -1,0 +1,5 @@
+name: uncalibrated_estimate_labeling
+title: Label Uncalibrated Estimates Before You Present Them
+description: Label every computed estimate as measured, calibrated or uncalibrated, never fabricate a fallback value, and name the assumed spec on spec dependent outputs.
+category: Work and knowledge
+include_in_prompt: false

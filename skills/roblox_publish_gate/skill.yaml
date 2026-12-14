@@ -1,0 +1,5 @@
+name: roblox_publish_gate
+title: Gate a Roblox Publish on Compile and Spawn Checks
+description: Compile server and client Luau, screen assets, and verify the spawn view before you publish a Roblox place or report a revision reflected.
+category: Creation
+include_in_prompt: true

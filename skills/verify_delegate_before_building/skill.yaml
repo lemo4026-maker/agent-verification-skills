@@ -1,0 +1,5 @@
+name: verify_delegate_before_building
+title: Verify the delegate before building
+description: Test what another agent can actually read, create, and place before you build its prompts or structure.
+category: Work and knowledge
+include_in_prompt: false

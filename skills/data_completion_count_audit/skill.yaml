@@ -1,0 +1,5 @@
+name: data_completion_count_audit
+title: Verify Data Counts Before Claiming Done
+description: Count every promised dimension of a data build or dashboard against its expected total before you report it done.
+category: Work and knowledge
+include_in_prompt: false

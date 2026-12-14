@@ -1,0 +1,5 @@
+name: verify_figure_and_state_from_source
+title: Verify Figures and States From the Source View
+description: Read expiry figures from the breakdown page, send states from the log, and volatile counts at runtime before you report them, never from a summary total, memory, or a number baked into a scheduled job.
+category: Work and knowledge
+include_in_prompt: false

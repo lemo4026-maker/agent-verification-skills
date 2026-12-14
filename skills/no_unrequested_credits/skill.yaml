@@ -1,0 +1,5 @@
+name: no_unrequested_credits
+title: Add No Unrequested Credits
+description: Publish only the exact copy the user approved with no added credits and confirm deletion scope before destructive edits.
+category: Communication
+include_in_prompt: false

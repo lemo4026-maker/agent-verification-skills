@@ -1,0 +1,5 @@
+name: derivative_fidelity_gate
+title: Benchmark a Derivative Against Its Original
+category: Creation
+description: Compare a remake, adaptation or batch derivative against the original beside it and pass one representative item through a quality gate before producing the rest.
+include_in_prompt: false

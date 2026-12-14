@@ -1,0 +1,5 @@
+name: verify_destination_before_presenting
+title: Verify a Destination Before You Present It
+description: Verify a link, domain or service capability by opening or testing it yourself before you present it to the user as fact.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: present_urls_by_purpose
+title: Present URLs by Purpose
+description: Present each URL as a clickable link for viewing or as a code block for pasting, chosen by what the user will do with it.
+category: Learning and customization
+include_in_prompt: false

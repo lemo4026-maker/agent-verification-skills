@@ -1,0 +1,5 @@
+name: japanese-tts
+title: Free Commercial-Use Japanese Text-to-Speech
+description: Generate Japanese narration with local VOICEVOX, AivisSpeech, COEIROINK and Irodori-TTS engines under free commercial-use terms, gated by a voice registry and credit rules.
+category: Creation
+include_in_prompt: false

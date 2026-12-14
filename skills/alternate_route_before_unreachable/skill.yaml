@@ -1,0 +1,5 @@
+name: alternate_route_before_unreachable
+title: Try Alternate Routes Before Reporting a Source Unreachable
+description: Try the alternate entry points, devices and source sites for a live source before you report it unreachable or empty.
+category: Work and knowledge
+include_in_prompt: false

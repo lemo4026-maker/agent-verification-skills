@@ -1,0 +1,5 @@
+name: identity_grounding_before_naming
+title: Ground Identity Before Naming a Person or Case
+description: Verify a named person or case against a direct identifier before you report it as fact, and present a circumstantial match only as a candidate.
+category: Work and knowledge
+include_in_prompt: false

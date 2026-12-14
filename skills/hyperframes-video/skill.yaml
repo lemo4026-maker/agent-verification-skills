@@ -1,0 +1,5 @@
+name: hyperframes-video
+title: Make Vertical Caption Videos with HyperFrames
+description: Render vertical 1080x1920 caption and motion-graphics videos to MP4 with the local HyperFrames CLI, with Japanese font and constrained-VM workarounds.
+category: Creation
+include_in_prompt: false

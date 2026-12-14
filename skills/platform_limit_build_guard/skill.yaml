@@ -1,0 +1,5 @@
+name: platform_limit_build_guard
+title: Platform Limit Build Guard
+description: Keep a stated platform limit visible through multi-iteration builds and search for a workaround before iterating past it.
+category: Creation
+include_in_prompt: false

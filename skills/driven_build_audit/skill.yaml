@@ -1,0 +1,5 @@
+name: driven_build_audit
+title: Drive a Build Before You Call It Done
+description: Drive a browser game or space through play and visual capture with debug hooks for rare states before you report it complete.
+category: Creation
+include_in_prompt: false

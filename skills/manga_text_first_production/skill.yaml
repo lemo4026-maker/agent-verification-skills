@@ -1,0 +1,5 @@
+name: manga_text_first_production
+title: Produce Multi Panel Comics Text First
+description: Produce a multi panel comic by fixing text first, deriving art from text, and checking each panel before compositing.
+category: Creation
+include_in_prompt: false

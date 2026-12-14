@@ -1,0 +1,5 @@
+name: generated_image_visual_qa
+title: Check Generated Media Before You Deliver It
+description: Inspect a generated image or video at pixel and frame level for anatomy, continuity, contamination and overlap errors before you deliver it.
+category: Creation
+include_in_prompt: false
